@@ -1,0 +1,118 @@
+.page {
+  min-height: 100vh;
+  padding: 36px 18px 60px;
+  background: radial-gradient(1200px at 50% 0%, #2c3e66, transparent), #0f172a;
+  color: #0f172a;
+  font-family: var(--font-geist-sans), "Inter", system-ui, -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.shell {
+  width: 100%;
+  max-width: 720px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero {
+  color: #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.subtitle {
+  color: #cbd5e1;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formGroup label {
+  font-weight: 700;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.primaryBtn {
+  background: linear-gradient(135deg, #10b981, #0ea271);
+  color: #ffffff;
+}
+
+.secondaryBtn {
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.success {
+  background: #d1fae5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.pill {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.shellNoSidebar {
+  min-height: 100vh;
+  background: radial-gradient(1200px at 50% 0%, #2c3e66, transparent), #0f172a;
+  color: #0f172a;
+}
